@@ -107,7 +107,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 <script>
 'use strict';
 (()=>{
-const BACKEND_URL = ""; // Сюда вставляется URL Cloudflare Worker для создания invoice Telegram Stars.
+const BACKEND_URL = "https://neon-star-sandy.vercel.app/api/pay"; // Сюда вставляется URL Cloudflare Worker для создания invoice Telegram Stars.
 const AdController = window.Adsgram ? window.Adsgram.init({ blockId: "66330" }) : null;
 const $=id=>document.getElementById(id),canvas=$('game'),ctx=canvas.getContext('2d',{alpha:false});
 const tg=window.Telegram?.WebApp;
